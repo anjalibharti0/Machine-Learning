@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "title": "Government Launches New Education Reform Program",
+    "author": "Ravi Sharma",
+    "text": "The government announced a new education reform policy aimed at improving digital learning in rural areas. Officials stated that the program will provide free tablets and internet access to students across the country.",
+    "label": 0
+  },
+  {
+    "id": 2,
+    "title": "Scientists Confirm Humans Can Survive Without Water for 60 Days",
+    "author": "Unknown",
+    "text": "A viral social media post claims that scientists have confirmed humans can survive without water for up to 60 days. Experts, however, have denied the claim and called it misleading.",
+    "label": 1
+  },
+  {
+    "id": 3,
+    "title": "Stock Markets Rise After Tech Sector Growth",
+    "author": "Ananya Verma",
+    "text": "Global stock markets showed positive growth today as major technology companies reported stronger-than-expected quarterly earnings.",
+    "label": 0
+  },
+  {
+    "id": 4,
+    "title": "Alien Spaceship Discovered Beneath the Pacific Ocean",
+    "author": "Daily Mystery News",
+    "text": "An online article claimed that researchers discovered an alien spaceship hidden beneath the Pacific Ocean. No scientific organization has verified the report.",
+    "label": 1
+  },
+  {
+    "id": 5,
+    "title": "New AI Tool Helps Farmers Predict Weather Conditions",
+    "author": "Priya Nair",
+    "text": "Researchers developed an AI-based platform that helps farmers predict rainfall and temperature changes to improve crop production.",
+    "label": 0
+  }
+]
